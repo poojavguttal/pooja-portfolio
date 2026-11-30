@@ -6,7 +6,7 @@
   <title>Pooja Guttal</title>
   <meta name="description" content="Pooja Guttal: research, projects, work and links.">
   <meta name="theme-color" content="#F5F6F3" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#121824" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#14181F" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="Pooja Guttal">
   <meta property="og:description" content="Research, projects, work and links.">
   <meta property="og:type" content="website">
@@ -15,22 +15,25 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
-  <link rel="stylesheet" href="css/styles.css?v=30">
+  <link rel="stylesheet" href="css/styles.css?v=76">
 
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
 </head>
 <body>
 
-  <!-- The hand-drawn highlighter stroke, reused behind every heading -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <!-- the hand-drawn highlighter stroke, reused behind every heading -->
     <symbol id="brush" viewBox="0 0 300 60" preserveAspectRatio="none">
       <path d="M8 30 C 22 22, 60 19, 110 20 C 160 21, 205 17, 250 19 C 272 20, 290 22, 294 27 C 297 32, 291 38, 282 40 C 250 45, 205 42, 160 44 C 115 46, 65 49, 28 47 C 14 46, 4 42, 3 37 C 2 34, 4 32, 8 30 Z"/>
+    </symbol>
+    <!-- paper clip on the research sheets -->
+    <symbol id="clip" viewBox="0 0 22 60">
+      <path d="M7 18 V46 a4 4 0 0 0 8 0 V10 a6 6 0 0 0 -12 0 V48 a8 8 0 0 0 16 0 V18" fill="none" stroke-width="2.4" stroke-linecap="round"/>
     </symbol>
   </svg>
 
   <header class="topbar">
     <a class="brand" href="#hello" data-go="hello">Pooja Guttal</a>
-
     <nav class="nav" aria-label="Sections">
       <a href="#work" data-go="work">Work</a>
       <a href="#projects" data-go="projects">Projects</a>
@@ -38,264 +41,291 @@
       <a href="#community" data-go="community">Community</a>
       <a href="#connect" data-go="connect">Connect</a>
     </nav>
-
     <div class="dots dots--top" aria-hidden="true"></div>
   </header>
 
   <main class="deck" id="deck" aria-roledescription="carousel" aria-label="Pooja Guttal">
     <div class="track" id="track">
 
-      <!-- HELLO -->
-      <section class="card card--hello" id="hello" aria-label="Hello">
-        <div class="avatar"><img src="assets/profile.jpg" alt="Photo of Pooja Guttal" width="120" height="120"></div>
-        <h1 class="hello-name">
-          <span class="mark">Pooja Guttal<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
-        </h1>
-        <p class="hint">Hit the arrow, swipe, or use &#8594;</p>
+      <!-- HELLO: a taped photo and the name -->
+      <section class="slide" id="hello" aria-label="Hello">
+        <div class="slide-inner hello">
+          <div class="avatar obj" style="--i:0">
+            <img src="assets/profile.jpg" alt="Photo of Pooja Guttal" width="180" height="180">
+          </div>
+          <h1 class="hello-name obj" style="--i:2">
+            <span class="mark">Pooja Guttal<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
+          </h1>
+          <p class="hint obj" style="--i:3">Hit the arrow, swipe, or use &#8594;</p>
+        </div>
       </section>
 
       <!-- WORK -->
-      <section class="card" id="work" aria-labelledby="work-h">
-        <h2 class="card-title" id="work-h">
-          <span class="mark">Work<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
-        </h2>
-        <ul class="timeline">
-          <li class="tl-item">
-            <span class="tl-logo"><img src="assets/logos/neuralnest.png" alt="" width="56" height="56"></span>
-            <div class="tl-body">
-              <div class="tl-text">
-                <span class="tl-role">AI Engineer</span>
-                <span class="tl-org">Neural Nest · Legal AI</span>
+      <section class="slide" id="work" aria-labelledby="work-h">
+        <div class="slide-inner">
+          <h2 class="slide-title" id="work-h">
+            <span class="mark">Work<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
+          </h2>
+          <ul class="timeline">
+            <li class="tl-item obj" style="--i:0">
+              <span class="tl-logo"><img src="assets/logos/neuralnest.png" alt="" width="56" height="56"></span>
+              <div class="tl-body">
+                <div class="tl-text">
+                  <span class="tl-role">AI Engineer</span>
+                  <span class="tl-org">Neural Nest · Legal AI</span>
+                </div>
+                <span class="tl-date">Jun 2026 – Present</span>
               </div>
-              <span class="tl-date">Jun 2026 – Present</span>
-            </div>
-          </li>
-          <li class="tl-item">
-            <span class="tl-logo"><img src="assets/logos/altumatim.svg" alt="" width="56" height="56"></span>
-            <div class="tl-body">
-              <div class="tl-text">
-                <span class="tl-role">AI Engineer Intern</span>
-                <span class="tl-org">Altumatim</span>
+            </li>
+            <li class="tl-item obj" style="--i:1">
+              <span class="tl-logo"><img src="assets/logos/altumatim.svg" alt="" width="56" height="56"></span>
+              <div class="tl-body">
+                <div class="tl-text">
+                  <span class="tl-role">AI Engineer Intern</span>
+                  <span class="tl-org">Altumatim</span>
+                </div>
+                <span class="tl-date">Feb 2026 – May 2026</span>
               </div>
-              <span class="tl-date">Feb 2026 – May 2026</span>
-            </div>
-          </li>
-          <li class="tl-item">
-            <span class="tl-logo"><img src="assets/logos/umbc.svg" alt="" width="56" height="56"></span>
-            <div class="tl-body">
-              <div class="tl-text">
-                <span class="tl-role">Research Assistant</span>
-                <span class="tl-org">UMBC</span>
+            </li>
+            <li class="tl-item obj" style="--i:2">
+              <span class="tl-logo"><img src="assets/logos/umbc.svg" alt="" width="56" height="56"></span>
+              <div class="tl-body">
+                <div class="tl-text">
+                  <span class="tl-role">Research Assistant</span>
+                  <span class="tl-org">UMBC</span>
+                </div>
+                <span class="tl-date">Oct 2024 – May 2026</span>
               </div>
-              <span class="tl-date">Oct 2024 – May 2026</span>
-            </div>
-          </li>
-          <li class="tl-item">
-            <span class="tl-logo"><img src="assets/logos/persistent.svg" alt="" width="56" height="56"></span>
-            <div class="tl-body">
-              <div class="tl-text">
-                <span class="tl-role">Software Engineer</span>
-                <span class="tl-org">Persistent Systems</span>
+            </li>
+            <li class="tl-item obj" style="--i:3">
+              <span class="tl-logo"><img src="assets/logos/persistent.svg" alt="" width="56" height="56"></span>
+              <div class="tl-body">
+                <div class="tl-text">
+                  <span class="tl-role">Software Engineer</span>
+                  <span class="tl-org">Persistent Systems</span>
+                </div>
+                <span class="tl-date">Aug 2022 – Aug 2024</span>
               </div>
-              <span class="tl-date">Aug 2022 – Aug 2024</span>
-            </div>
-          </li>
-          <li class="tl-item">
-            <span class="tl-logo"><img src="assets/logos/l2mrail.png" alt="" width="56" height="56"></span>
-            <div class="tl-body">
-              <div class="tl-text">
-                <span class="tl-role">Software Engineer Intern</span>
-                <span class="tl-org">L2MRail</span>
+            </li>
+            <li class="tl-item obj" style="--i:4">
+              <span class="tl-logo"><img src="assets/logos/l2mrail.png" alt="" width="56" height="56"></span>
+              <div class="tl-body">
+                <div class="tl-text">
+                  <span class="tl-role">Software Engineer Intern</span>
+                  <span class="tl-org">L2MRail</span>
+                </div>
+                <span class="tl-date">Sep 2021 – Jan 2022</span>
               </div>
-              <span class="tl-date">Sep 2021 – Jan 2022</span>
-            </div>
-          </li>
-        </ul>
+            </li>
+          </ul>
+        </div>
       </section>
 
       <!-- PROJECTS -->
-      <section class="card card--wide" id="projects" aria-labelledby="projects-h">
-        <h2 class="card-title" id="projects-h">
-          <span class="mark">Projects<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
-        </h2>
-        <ul class="tiles">
-          <li>
-            <a class="tile" href="https://github.com/poojavguttal/Computer-Use-Automation-System" target="_blank" rel="noopener">
-              <span class="tile-tag">AI Agents</span>
-              <span class="tile-title">Computer-Use Automation System</span>
-              <span class="tile-desc">An AI agent that sees the screen and uses apps like a person to finish multi-step tasks.</span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-          <li>
-            <a class="tile" href="https://github.com/poojavguttal/CBT_LLM" target="_blank" rel="noopener">
-              <span class="tile-tag">LLMs · Health</span>
-              <span class="tile-title">CBT-Guided AI for Mental Health</span>
-              <span class="tile-desc">Bridging CBT reasoning and clinical ontologies for safer mental health systems.</span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-          <li>
-            <a class="tile" href="https://github.com/poojaguttalmd/RAG_Medical_Chatbot" target="_blank" rel="noopener">
-              <span class="tile-tag">RAG · Health</span>
-              <span class="tile-title">FactMed AI</span>
-              <span class="tile-desc">A medical assistant that grounds answers in trusted MedQuAD sources to reduce hallucinations.</span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-          <li>
-            <a class="tile" href="https://github.com/poojavguttal/Plant-Disease-Detection-As-A-Service" target="_blank" rel="noopener">
-              <span class="tile-tag">Computer Vision</span>
-              <span class="tile-title">LeafSense: AI Plant Health Advisor</span>
-              <span class="tile-desc">Diagnoses crop diseases from a leaf photo and recommends how to treat it.</span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-          <li>
-            <a class="tile" href="https://github.com/poojavguttal/Smart_Grid_Anomaly_Novelty_Detection" target="_blank" rel="noopener">
-              <span class="tile-tag">Machine Learning</span>
-              <span class="tile-title">Smart Grid Anomaly Detection</span>
-              <span class="tile-desc">Detects electricity theft in smart-meter data with anomaly-detection models.</span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-          <li>
-            <a class="tile" href="https://github.com/poojavguttal/FindMe" target="_blank" rel="noopener">
-              <span class="tile-tag">Web Platform</span>
-              <span class="tile-title">Find Me: Discover. Connect. Shop.</span>
-              <span class="tile-desc">A social shopping platform that helps small businesses reach customers.</span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-        </ul>
+      <section class="slide" id="projects" aria-labelledby="projects-h">
+        <div class="slide-inner">
+          <h2 class="slide-title" id="projects-h">
+            <span class="mark">Projects<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
+          </h2>
+          <ul class="pcards">
+            <li class="obj" style="--i:0">
+              <a class="pcard" href="https://github.com/poojavguttal/Computer-Use-Automation-System" target="_blank" rel="noopener" style="--c:#A9CCF2">
+                <span class="pcard-body">
+                  <span class="pcard-tag">AI Agents</span>
+                  <span class="pcard-head">
+                    <span class="pcard-badge" aria-hidden="true"><svg class="pcard-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect pathLength="1" x="6" y="10" width="52" height="38" rx="4"/><path pathLength="1" d="M6 18h52"/><path pathLength="1" d="M28 27l15 6-6.5 2-2 6.5z"/><path pathLength="1" d="M22 56h20"/></svg></span>
+                    <span class="pcard-title">Computer-Use Automation System</span>
+                  </span>
+                  <span class="pcard-desc">An AI agent that sees the screen and uses apps like a person to finish multi-step tasks.</span>
+                </span>
+                <span class="pcard-foot">View on GitHub <span class="pcard-arrow" aria-hidden="true">&#8599;</span></span>
+              </a>
+            </li>
+            <li class="obj" style="--i:1">
+              <a class="pcard" href="https://cbt-llm.github.io/cbt-llm/" target="_blank" rel="noopener" style="--c:#F6B8C8">
+                <span class="pcard-body">
+                  <span class="pcard-tag">LLMs · Health</span>
+                  <span class="pcard-head">
+                    <span class="pcard-badge" aria-hidden="true"><svg class="pcard-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path pathLength="1" d="M8 12h48v30H30l-12 10V42H8z"/><path pathLength="1" d="M32 36s-9-5.5-9-11a4.5 4.5 0 0 1 9-1.5 4.5 4.5 0 0 1 9 1.5c0 5.5-9 11-9 11z"/></svg></span>
+                    <span class="pcard-title">CBT-Guided AI for Mental Health</span>
+                  </span>
+                  <span class="pcard-desc">Bridging CBT reasoning and clinical ontologies for safer mental health systems.</span>
+                </span>
+                <span class="pcard-foot">View project <span class="pcard-arrow" aria-hidden="true">&#8599;</span></span>
+              </a>
+            </li>
+            <li class="obj" style="--i:2">
+              <a class="pcard" href="https://github.com/poojaguttalmd/RAG_Medical_Chatbot" target="_blank" rel="noopener" style="--c:#9FDCC6">
+                <span class="pcard-body">
+                  <span class="pcard-tag">RAG · Health</span>
+                  <span class="pcard-head">
+                    <span class="pcard-badge" aria-hidden="true"><svg class="pcard-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path pathLength="1" d="M14 6h24l12 12v40H14z"/><path pathLength="1" d="M38 6v12h12"/><path pathLength="1" d="M32 28v16M24 36h16"/></svg></span>
+                    <span class="pcard-title">FactMed AI</span>
+                  </span>
+                  <span class="pcard-desc">A medical assistant that grounds answers in trusted MedQuAD sources to reduce hallucinations.</span>
+                </span>
+                <span class="pcard-foot">View on GitHub <span class="pcard-arrow" aria-hidden="true">&#8599;</span></span>
+              </a>
+            </li>
+            <li class="obj" style="--i:3">
+              <a class="pcard" href="https://github.com/poojavguttal/Plant-Disease-Detection-As-A-Service" target="_blank" rel="noopener" style="--c:#B5DC8C">
+                <span class="pcard-body">
+                  <span class="pcard-tag">Computer Vision</span>
+                  <span class="pcard-head">
+                    <span class="pcard-badge" aria-hidden="true"><svg class="pcard-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path pathLength="1" d="M10 54C10 28 26 12 54 10c0 28-16 44-44 44z"/><path pathLength="1" d="M10 54l28-28M26 38h10M32 32V22"/></svg></span>
+                    <span class="pcard-title">LeafSense: AI Plant Health Advisor</span>
+                  </span>
+                  <span class="pcard-desc">Diagnoses crop diseases from a leaf photo and recommends how to treat it.</span>
+                </span>
+                <span class="pcard-foot">View on GitHub <span class="pcard-arrow" aria-hidden="true">&#8599;</span></span>
+              </a>
+            </li>
+            <li class="obj" style="--i:4">
+              <a class="pcard" href="https://github.com/poojavguttal/Smart_Grid_Anomaly_Novelty_Detection" target="_blank" rel="noopener" style="--c:#F7D35C">
+                <span class="pcard-body">
+                  <span class="pcard-tag">Machine Learning</span>
+                  <span class="pcard-head">
+                    <span class="pcard-badge" aria-hidden="true"><svg class="pcard-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path pathLength="1" d="M36 4L16 36h15l-4 24 21-34H33z"/></svg></span>
+                    <span class="pcard-title">Smart Grid Anomaly Detection</span>
+                  </span>
+                  <span class="pcard-desc">Detects electricity theft in smart-meter data with anomaly-detection models.</span>
+                </span>
+                <span class="pcard-foot">View on GitHub <span class="pcard-arrow" aria-hidden="true">&#8599;</span></span>
+              </a>
+            </li>
+            <li class="obj" style="--i:5">
+              <a class="pcard" href="https://github.com/poojavguttal/FindMe" target="_blank" rel="noopener" style="--c:#CDB8F2">
+                <span class="pcard-body">
+                  <span class="pcard-tag">Web Platform</span>
+                  <span class="pcard-head">
+                    <span class="pcard-badge" aria-hidden="true"><svg class="pcard-icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path pathLength="1" d="M12 20h40l-4 38H16z"/><path pathLength="1" d="M24 26v-8a8 8 0 0 1 16 0v8"/></svg></span>
+                    <span class="pcard-title">Find Me: Discover. Connect. Shop.</span>
+                  </span>
+                  <span class="pcard-desc">A social shopping platform that helps small businesses reach customers.</span>
+                </span>
+                <span class="pcard-foot">View on GitHub <span class="pcard-arrow" aria-hidden="true">&#8599;</span></span>
+              </a>
+            </li>
+          </ul>
+        </div>
       </section>
 
-      <!-- RESEARCH -->
-      <section class="card card--wide" id="research" aria-labelledby="research-h">
-        <h2 class="card-title" id="research-h">
-          <span class="mark">Research<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
-        </h2>
-        <ul class="tiles tiles--3">
-          <li>
-            <a class="tile" href="https://arxiv.org/abs/2605.00318" target="_blank" rel="noopener">
-              <span class="tile-tags">
-                <span class="tile-tag">First author</span>
-                <span class="tile-tag">arXiv · 2026</span>
+      <!-- RESEARCH: clipped papers -->
+      <section class="slide" id="research" aria-labelledby="research-h">
+        <div class="slide-inner">
+          <h2 class="slide-title" id="research-h">
+            <span class="mark">Research<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
+          </h2>
+          <ul class="papers">
+            <li class="paper obj" style="--i:0;--r:-1.5deg">
+              <svg class="clip" aria-hidden="true" focusable="false"><use href="#clip"/></svg>
+              <span class="stamps">
+                <span class="stamp">First author</span>
+                <span class="stamp">arXiv · 2026</span>
               </span>
-              <span class="tile-title">Structure-Aware Chunking for Tabular Data in RAG</span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-          <li>
-            <div class="tile tile--static">
-              <span class="tile-tags">
-                <span class="tile-tag">&#9733; Best Demo · ACII 2026</span>
+              <span class="paper-title">Structure-Aware Chunking for Tabular Data in RAG</span>
+              <span class="paper-lines" aria-hidden="true"></span>
+              <span class="paper-links">
+                <a class="pill pill--main" href="https://arxiv.org/abs/2605.00318" target="_blank" rel="noopener">Paper &#8599;</a>
               </span>
-              <span class="tile-title">Where Do LLMs Fall Short in CBT-Guided Affective Reasoning?</span>
-              <span class="tile-links">
-                <a class="pill" href="https://arxiv.org/abs/2607.02885" target="_blank" rel="noopener">Paper &#8599;</a>
-                <a class="pill" href="https://huggingface.co/spaces/vaishnavisinha/cbt-lens" target="_blank" rel="noopener">Demo &#8599;</a>
+            </li>
+            <li class="paper obj" style="--i:1;--r:1deg">
+              <svg class="clip" aria-hidden="true" focusable="false"><use href="#clip"/></svg>
+              <span class="seal" aria-hidden="true">&#9733;</span>
+              <span class="stamps">
+                <span class="stamp stamp--gold">&#9733; Best Demo · ACII 2026</span>
               </span>
-            </div>
-          </li>
-          <li>
-            <a class="tile" href="https://drive.google.com/file/d/1MKBgnG6cDYgqP2zVJDLY8DN0DdCC45kR/view?usp=sharing" target="_blank" rel="noopener">
-              <span class="tile-tags">
-                <span class="tile-tag">Preprint</span>
+              <span class="paper-title">Where Do LLMs Fall Short in CBT-Guided Affective Reasoning?</span>
+              <span class="paper-lines" aria-hidden="true"></span>
+              <span class="paper-links">
+                <a class="pill pill--main" href="https://arxiv.org/abs/2607.02885" target="_blank" rel="noopener">Paper &#8599;</a>
+                <a class="pill" href="https://cbt-llm.github.io/cbt-llm/" target="_blank" rel="noopener">Demo &#8599;</a>
               </span>
-              <span class="tile-title">Controlling Hallucinations in LLMs for Genre-Specific Storytelling</span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-        </ul>
+            </li>
+            <li class="paper obj" style="--i:2;--r:-0.6deg">
+              <svg class="clip" aria-hidden="true" focusable="false"><use href="#clip"/></svg>
+              <span class="stamps">
+                <span class="stamp">Preprint</span>
+              </span>
+              <span class="paper-title">Controlling Hallucinations in LLMs for Genre-Specific Storytelling</span>
+              <span class="paper-lines" aria-hidden="true"></span>
+              <span class="paper-links">
+                <a class="pill pill--main" href="https://drive.google.com/file/d/1MKBgnG6cDYgqP2zVJDLY8DN0DdCC45kR/view?usp=sharing" target="_blank" rel="noopener">Paper &#8599;</a>
+              </span>
+            </li>
+          </ul>
+        </div>
       </section>
 
-      <!-- COMMUNITY -->
-      <section class="card" id="community" aria-labelledby="community-h">
-        <h2 class="card-title" id="community-h">
-          <span class="mark">Community<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
-        </h2>
-        <ul class="timeline">
-          <li class="tl-item">
-            <span class="tl-logo tl-logo--fill"><img src="assets/logos/rewritingthecode.png" alt="" width="56" height="56"></span>
-            <div class="tl-body">
-              <div class="tl-text">
-                <span class="tl-role">Rewriting the Code</span>
-                <span class="tl-org">Community for women in tech</span>
-              </div>
-            </div>
-          </li>
-          <li class="tl-item">
-            <span class="tl-logo"><img src="assets/logos/aws.svg" alt="" width="56" height="56"></span>
-            <div class="tl-body">
-              <div class="tl-text">
-                <span class="tl-role">AWS She Builds</span>
-                <span class="tl-org">Mentee · Career mentorship program</span>
-              </div>
-            </div>
-          </li>
-          <li class="tl-item">
-            <span class="tl-logo tl-logo--full"><img src="assets/logos/avisa.png" alt="" width="56" height="56"></span>
-            <div class="tl-body">
-              <div class="tl-text">
-                <span class="tl-role">Avisa Trust</span>
-                <span class="tl-org">NGO for underprivileged kids</span>
-              </div>
-            </div>
-          </li>
-        </ul>
+      <!-- COMMUNITY: pinned sticky notes -->
+      <section class="slide" id="community" aria-labelledby="community-h">
+        <div class="slide-inner">
+          <h2 class="slide-title" id="community-h">
+            <span class="mark">Community<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
+          </h2>
+          <ul class="notes">
+            <li class="note note--butter obj" style="--i:0;--r:-3deg">
+              <span class="pin" aria-hidden="true"></span>
+              <span class="logo logo--fill"><img src="assets/logos/rewritingthecode.png" alt="" width="56" height="56"></span>
+              <span class="note-title">Rewriting the Code</span>
+              <span class="note-text">Community for women in tech</span>
+            </li>
+            <li class="note note--pink obj" style="--i:1;--r:2deg">
+              <span class="pin" aria-hidden="true"></span>
+              <span class="logo"><img src="assets/logos/aws.svg" alt="" width="56" height="56"></span>
+              <span class="note-title">AWS She Builds</span>
+              <span class="note-text">Mentee · Career mentorship program</span>
+            </li>
+            <li class="note note--mint obj" style="--i:2;--r:-1.5deg">
+              <span class="pin" aria-hidden="true"></span>
+              <span class="logo logo--full"><img src="assets/logos/avisa.png" alt="" width="56" height="56"></span>
+              <span class="note-title">Avisa Trust</span>
+              <span class="note-text">NGO for underprivileged kids</span>
+            </li>
+          </ul>
+        </div>
       </section>
 
       <!-- CONNECT -->
-      <section class="card" id="connect" aria-labelledby="connect-h">
-        <h2 class="card-title" id="connect-h">
-          <span class="mark">Connect<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
-        </h2>
-
-        <ul class="contacts">
-          <li>
-            <a class="tile contact" href="mailto:poojaguttal.md@gmail.com">
-              <span class="tl-logo"><img src="assets/logos/email.svg" alt="" width="48" height="48"></span>
-              <span class="contact-text">
-                <span class="tile-title">Email</span>
-                <span class="contact-handle">poojaguttal.md@gmail.com</span>
-              </span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-          <li>
-            <a class="tile contact" href="https://linkedin.com/in/poojaguttal" target="_blank" rel="noopener">
-              <span class="tl-logo"><img src="assets/logos/linkedin.svg" alt="" width="48" height="48"></span>
-              <span class="contact-text">
-                <span class="tile-title">LinkedIn</span>
-                <span class="contact-handle">in/poojaguttal</span>
-              </span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-          <li>
-            <a class="tile contact" href="https://github.com/poojavguttal" target="_blank" rel="noopener">
-              <span class="tl-logo"><img src="assets/logos/github.svg" alt="" width="48" height="48"></span>
-              <span class="contact-text">
-                <span class="tile-title">GitHub</span>
-                <span class="contact-handle">poojavguttal</span>
-              </span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-          <li>
-            <a class="tile contact" href="https://drive.google.com/file/d/1p-CjJUPsq-qas1gBhUiaSZYxAx-itgUA/view?usp=sharing" target="_blank" rel="noopener">
-              <span class="tl-logo"><img src="assets/logos/resume.svg" alt="" width="48" height="48"></span>
-              <span class="contact-text">
-                <span class="tile-title">Resume</span>
-                <span class="contact-handle">View PDF</span>
-              </span>
-              <span class="tile-arrow" aria-hidden="true">&#8599;</span>
-            </a>
-          </li>
-        </ul>
-
-        <p class="footnote">&#169; 2026 Pooja Guttal</p>
+      <section class="slide" id="connect" aria-labelledby="connect-h">
+        <div class="slide-inner connect">
+          <h2 class="slide-title" id="connect-h">
+            <span class="mark">Connect<svg class="brush" aria-hidden="true" focusable="false"><use href="#brush"/></svg></span>
+          </h2>
+          <ul class="ctiles">
+            <li class="obj" style="--i:0">
+              <a class="ctile" href="mailto:poojaguttal.md@gmail.com" style="--c:var(--butter)">
+                <span class="ctile-icon"><img src="assets/logos/email.svg" alt="" width="26" height="26"></span>
+                <span class="ctile-text">
+                  <span class="ctile-label">Email</span>
+                  <span class="ctile-handle">poojaguttal.md@gmail.com</span>
+                </span>
+                <span class="ctile-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+            <li class="obj" style="--i:1">
+              <a class="ctile" href="https://linkedin.com/in/poojaguttal" target="_blank" rel="noopener" style="--c:var(--sky)">
+                <span class="ctile-icon"><img src="assets/logos/linkedin.svg" alt="" width="26" height="26"></span>
+                <span class="ctile-text">
+                  <span class="ctile-label">LinkedIn</span>
+                  <span class="ctile-handle">in/poojaguttal</span>
+                </span>
+                <span class="ctile-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+            <li class="obj" style="--i:2">
+              <a class="ctile" href="https://github.com/poojavguttal" target="_blank" rel="noopener" style="--c:var(--mint)">
+                <span class="ctile-icon"><img src="assets/logos/github.svg" alt="" width="26" height="26"></span>
+                <span class="ctile-text">
+                  <span class="ctile-label">GitHub</span>
+                  <span class="ctile-handle">poojavguttal</span>
+                </span>
+                <span class="ctile-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+            </li>
+          </ul>
+          <p class="footnote">&#169; 2026 Pooja Guttal</p>
+        </div>
       </section>
 
     </div>
@@ -314,6 +344,6 @@
     </button>
   </footer>
 
-  <script src="js/main.js?v=30"></script>
+  <script src="js/main.js?v=70"></script>
 </body>
 </html>
